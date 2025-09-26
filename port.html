@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jero Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="port.css">
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Portfolio</div>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <!-- <li><a href="#services">Services</a></li> -->
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#Projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger"><i class="fa fa-bars"></i></div>
+  </nav>
+
+  <!-- Main Section -->
+  <div class="container" id="home">
+    <div class="left">
+      <img src="image/pic/profile.pic.jpg" alt="Profile">
+    </div>
+    <div class="right">
+      <h1>Hi, I'm <span>Jero Sheldon</span></h1>
+                <h2 class="role">I'm a
+            <span style="--i:4" data-text="Coder">Coder</span>
+            <span style="--i:3" data-text="Web Developer">Web Developer</span>
+            <span style="--i:2" data-text="Frontend Developer">Frontend Developer</span>
+            <span style="--i:1" data-text="Backend Developer">Backend Developer</span>
+          </h2>
+
+      <p>I’m a Web Developer passionate about building responsive, user-friendly, and scalable websites. <br> I enjoy transforming ideas into interactive Projectss using modern web technologies.</p>
+      
+      <div class="socials">
+        <a href="https://www.instagram.com/_.jero._"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/jero-sheldon-j-9a3a87324"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/jerosheldon/front_end_development"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:jerosheldon26@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+
+    <button type="button" class="btn btn-primary p-2 fs-5 fw-bold" data-bs-toggle="modal" data-bs-target="#imageModal">Check Resume
+ 
+</button>
+<!-- Modal for resume -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="imageModalLabel">Resume</h5>
+        <!-- This is the X button -->
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body text-center">
+        <img src="image/pic/resume.jpg" alt="Sample Image" class="img-fluid" style="height: 600px;">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+
+<div>
+  
+ <section class="skills" id="skills">
+  <h2>Skills</h2>
+  <p>Here are some of my skills on which I have learnt.</p>
+
+  <div class="skills-container">
+    <!-- Webdevelopment Card -->
+    <div class="skill-card">
+      <h3>Web Development</h3>
+      <div class="skill-items">
+        <span><img src="image/pic/html.png" alt=""> HTML</span>
+        <span><img src="image/pic/css.png" alt=""> CSS</span>
+        <span><img src="image/pic/javascript.png" alt=""> JavaScript</span>
+        <span><img src="image/pic/Bootstrap.png" alt=""> Bootstrap</span>
+        <span><img src="image/pic/sql.png" alt=""> SQL</span>
+        <span><img src="image/pic/java.png" alt=""> Java</span>
+      </div>
+    </div>
+
+    <!-- Others Card -->
+    <div class="skill-card">
+      <h3>Others</h3>
+      <div class="skill-items">
+        <span><img src="image/pic/gitt.png" alt=""> Git</span>
+        <span><img src="image/pic/github.png" alt=""> GitHub</span>
+        <span><img src="image/pic/vscode.png" alt=""> VS Code</span>
+        <span><img src="image/pic/canva.webp" alt=""> Canva</span>
+        <span><img src="image/pic/picsart.webp" alt=""> PicsArt</span>
+        <!-- <span><img src="image/pic/microsoft.png" alt=""> Power BI</span> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+   <section id="education" class="Education py-3">
+  <div class="container">
+    <h2 class="text-center text-danger mb-5">Education</h2>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Card 1 -->
+      <div class="col-lg-6 col-md-6">
+        <div class="card h-100 text-white p-3">
+          <div class="card-body d-flex flex-column">
+            <h3 class="fs-4 mb-3"><i class="fa-solid fa-user-graduate me-2"></i>B.E Computer Science & Engineering</h3>
+            <p class="flex-grow-1">Graduated with a passion for innovation, problem-solving, and building connected solutions.<br><br><strong>Dhanalakshmi Srinivasan Engineering College(A), Perambalur</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-6 col-md-6">
+        <div class="card h-100  text-white p-3">
+          <div class="card-body  d-flex flex-column">
+            <h3 class="fs-4 mb-3"><i class="fa-solid fa-user-graduate me-2"></i>HSC (Biology Group)</h3>
+            <p class="flex-grow-1">Completed Higher Secondary with strong academics, discipline, and interest in science & communication.<br><br><strong>St. Joseph Academy Matric Hr Sec School, Sankarapuram</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-6 col-md-6">
+        <div class="card h-100  text-white p-3">
+          <div class="card-body d-flex flex-column">
+            <h3 class="fs-4 mb-3"><i class="fa-solid fa-user-graduate me-2"></i>SSLC</h3>
+            <p class="flex-grow-1">Built strong academic base focusing on discipline, logical thinking, and learning skills.<br><br><strong>St. Joseph Academy Matric Hr Sec School, Sankarapuram</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-6 col-md-6">
+        <div class="card h-100  text-white p-3">
+          <div class="card-body d-flex flex-column">
+            <h3 class="fs-4 mb-3"><i class="fa-solid fa-code me-2"></i>Web Developer Course</h3>
+            <p class="flex-grow-1">Completed a course to craft responsive and user-friendly websites with modern design.<br><br><strong>SLA Institution, Chennai</strong></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="Projects" style="background:#000; padding:50px 0;">
+  <div class="container">
+    <h2 class="text-center mb-5" style="color:red; ">My Projects</h2>
+
+    <div class="row justify-content-center">
+
+      <!-- Project Card -->
+      <div class="col-md-5" id="">
+        <div class="project-card text-center p-3">
+          <!-- Project Image -->
+          <img src="image/pic/port.img.jpg" alt="Med Clean" class="img-fluid rounded mb-3">
+
+          <!-- Tech Stack Badges -->
+          <div class="mb-2">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">Bootstrap</span>
+            <span class="badge">JavaScript</span>
+          </div>
+
+          <!-- Project Title -->
+          <h4>Med Clean - fast medicine delivery & home cleaning</h4>
+
+          <!-- Project Description -->
+          <p>
+           Developed a responsive Medicine Delivery and Home Cleaning website using HTML, CSS, Bootstrap, and JavaScript.
+Seamless booking, real-time delivery updates, and a clean user interface designed for convenience and trust
+          </p>
+
+          <!-- Buttons -->
+          <div>
+            <a href="https://github.com/jerosheldon/MedClean" class="btn-custom">View Code</a>
+            <a href="https://jerosheldon.github.io/MedClean/" class="btn-custom">View Live Website</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Hover Effect CSS -->
+
+
+  <!-- -----------------Contact Section----------------- -->
+<section id="contact" class="contact py-5">
+    <h2>Contact Me</h2>
+  <div class="container-fluid">
+  
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8">
+        <form class="p-4 rounded shadow" style="background:#0b0b0b; border:1px solid rgba(255,255,255,0.1);">
+          
+          <!-- Name -->
+          <div class="form-floating mb-3">
+            <input type="text" class="form-control bg-dark text-light border-secondary" id="name" placeholder="Your Name" required>
+            <label for="name" class="fs-6">Name</label>
+          </div>
+
+          <!-- Gmail -->
+          <div class="form-floating mb-3">
+            <input type="email" class="form-control bg-dark text-light border-secondary" id="email" placeholder="Your Gmail" required>
+            <label for="email" class="fs-6">Gmail</label>
+          </div>
+
+          <!-- Message -->
+          <div class="form-floating mb-3">
+            <textarea class="form-control bg-dark text-light border-secondary" placeholder="Leave a message here" id="message" style="height: 120px" required></textarea>
+            <label for="message" class="fs-6">Message</label>
+          </div>
+
+          <!-- Button -->
+          <button type="submit" class="btn w-100" style="background:#ff3b3b; color:#000; font-weight:600;font-size: 1rem;">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <footer>
+  
+    <p>© 2025 Jero shedlon J. All rights reserved.</p>
+    <div class="footer-socials" style="margin:1rem 0;">
+      <a href="https://www.instagram.com/_.jero._" ><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://www.linkedin.com/in/jero-sheldon-j-9a3a87324" ><i class="fa-regular fa-envelope"></i></a>
+      <a href="#" ><i class="fa-brands fa-github"></i></a>
+      <a href="#" ><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <p>Designed & Built by  Jero sheldon J</p>
+ 
+</footer>
+
+  <script>
+    
+    // Toggle Menu
+    const hamburger = document.querySelector(".hamburger");
+    const navMenu = document.querySelector("nav ul");
+
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+
+    // Typing Effect
+    // const roles = ["Web Developer", "Frontend Developer", "Backend Developer", "Coder"];
+    // let i = 0;
+    // const typingSpan = document.querySelector(".typing");
+
+    // setInterval(() => {
+    //   typingSpan.textContent = roles[i];
+    //   i = (i + 1) % roles.length;
+    // }, 3000);
+
+
+    
+        // Active link on scroll
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll("nav ul li a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        const sectionHeight = section.clientHeight;
+        if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+          current = section.getAttribute("id");
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === "#" + current) {
+          link.classList.add("active");
+        }
+      });
+    });
+    
+     
+  </script>
+<!-- SweetAlert2 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+
+<!-- <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    Swal.fire({
+      title: 'Welcome!',
+      text: 'Thanks for visiting. This page is fully responsive for large, medium, and small screens.',
+      icon: 'warning',
+      confirmButtonText: 'Ok',
+      background: '#000',   // Black background
+      color: '#fff'         // White text for readability
+    });
+  });
+</script> -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
